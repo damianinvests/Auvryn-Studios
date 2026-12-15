@@ -56,13 +56,6 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onOpenConsultati
 
           {/* Right — Glass Contact Card */}
           <div className="flex items-center gap-4 rounded-xl bg-black/50 p-3.5 backdrop-blur-md border border-white/25 shadow-2xl">
-            <img
-              src="/assets/images/damian_romero_headshot.jpg"
-              alt="Damian Romero, founder of Auvryn Studios"
-              className="h-24 w-20 rounded-lg object-cover"
-              loading="eager"
-              decoding="async"
-            />
             <div className="flex flex-col gap-1.5 pr-2">
               <span className="text-sm font-medium text-white">Talk with Damian</span>
               <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-white/70">
