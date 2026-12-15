@@ -34,7 +34,7 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ onOpen
                   </div>
                 ))}
                 <span className="ml-2 font-mono text-xs text-white/90 font-medium">
-                  TrustScore <strong className="text-white">4.9</strong> | 48+ Verified Reviews
+                  TrustScore <strong className="text-white">5.0</strong> | 48+ Verified Reviews
                 </span>
               </div>
             </div>
